@@ -1,0 +1,8 @@
+selenium
+requests
+google
+google-api-python-client
+beautifulsoup4 
+pandas 
+webdriver-manager
+google_auth_oauthlib
